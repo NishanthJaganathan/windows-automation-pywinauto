@@ -1,0 +1,7 @@
+appium-python-client==3.1.1
+selenium==4.23.1
+pytest==8.3.2
+pytest-xdist==3.5.0
+pytest-html==4.1.1
+pywin32==311
+requests==2.32.3
